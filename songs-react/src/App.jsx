@@ -13,38 +13,33 @@ const assetUrl = (path) => {
 const songs = [
   {
     id: 0,
-    title: 'Muimui',
-    audio: assetUrl('assets/songs/muimui.mp3')
+    title: 'Atlanta',
+    audio: assetUrl('assets/audio/produced/atlanta v2.mp3')
   },
   {
     id: 1,
-    title: 'Atlanta',
-    audio: assetUrl('assets/songs/atlanta v2.mp3')
-  },
-  {
-    id: 2,
     title: 'Motorola',
     audio: assetUrl('assets/songs/Motorola.wav')
   },
   {
-    id: 3,
+    id: 2,
     title: 'Good Company',
-    audio: assetUrl('assets/songs/goodcompany.mp3')
+    audio: assetUrl('assets/audio/produced/goodcompany.mp3')
   },
   {
-    id: 4,
+    id: 3,
     title: 'Melotron RSQ8 v1',
     audio: assetUrl('assets/songs/Melotron RSQ8 v1.mp3')
   },
   {
-    id: 5,
+    id: 4,
     title: 'Rubies',
-    audio: assetUrl('assets/songs/Rubies.mp3')
+    audio: assetUrl('assets/audio/produced/Rubies.mp3')
   },
   {
-    id: 6,
+    id: 5,
     title: 'IMMATURE',
-    audio: assetUrl('assets/songs/IMMATURE .wav')
+    audio: assetUrl('assets/audio/produced/IMMATURE.wav')
   }
 ]
 
